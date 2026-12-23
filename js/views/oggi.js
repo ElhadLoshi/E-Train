@@ -1,9 +1,10 @@
 import { today, addDays, dayLong, day3, dm, dmy, diffDays, dow, plural, stamp } from '../util.js';
 import { CHECKS } from '../guide-data.js';
 import * as L from '../logic.js';
-import { getLog, get, logDates } from '../store.js';
+import { getLog, get, set, logDates } from '../store.js';
 import { esc, md, it, icon, statusDot, dayTags, facts, zonesBox, profile, kmMeter, doneSummary, gymLabel, TYPES } from './common.js';
 import { scene, pebble, glyph } from '../art.js';
+import * as sync from '../sync.js';
 
 export default function oggi() {
   const now = today(), p = L.planDay(now), l = getLog(now), w = p?.week || L.weekOf(now), day = p?.day;
@@ -49,9 +50,17 @@ export default function oggi() {
   const ck = get.checks(), due = CHECKS.dafare.filter(c => !ck['dafare:' + c.id] && diffDays(now, c.due) <= 21);
   const du = due.length ? `<h2 class="sec">In scadenza</h2><section class="card">${due.map(c => `<div class="row"><span class="grow">${esc(c.text)}<br><span class="sm ${c.due < now ? '' : 'dim'}" ${c.due < now ? 'style="color:var(--bad)"' : ''}>${esc(c.when)}</span></span></div>`).join('')}<a class="link" href="#/guida/checklist">Apri la checklist</a></section>` : '';
 
-  const bk = get.backup(), n = logDates().length;
+  // la copia su GitHub: si dice solo se serve fare qualcosa
+  const sy = sync.state();
+  if (!sy.connected) { if (!get.settings().noGh) warn.push('<div class="callout"><b>Salva da sola su GitHub.</b> Ogni registrazione finisce anche nel tuo repository privato, e da lì arrivano i dati del Garmin. <br><a class="link" href="#/dati/github">Collega</a> &nbsp; <button type="button" class="link" data-a="nogh">Non ora</button></div>'); }
+  else if (sy.err && ['token', 'accesso'].includes(sy.err.code)) warn.push(`<div class="callout warn"><b>La copia su GitHub è ferma.</b> ${esc(sy.err.text)} <br><a class="link" href="#/dati/github">Sistema</a></div>`);
+  else if (sy.pending && sy.ok && Date.now() - sy.ok > 2 * 864e5) warn.push('<div class="callout warn"><b>Da due giorni non riesco a copiare su GitHub.</b> <a class="link" href="#/dati/github">Controlla</a></div>');
+  else if (sy.gst?.errore === 'chiave-non-valida') warn.push('<div class="callout warn"><b>La chiave di Garmin è scaduta.</b> <a class="link" href="#/dati/garmin">Creane una nuova</a></div>');
+
+  const bk = get.backup(), n = sy.connected ? 0 : logDates().length;
   const bak = n >= 7 && (!bk || Date.now() - bk.ts > 14 * 864e5) ? `<div class="callout"><b>${bk ? `Ultimo backup: ${stamp(bk.ts)}.` : 'Non hai ancora fatto un backup.'}</b> I dati stanno solo su questo telefono. <a class="link" href="#/dati">Salva una copia</a></div>` : '';
 
   return { title: 'Oggi', over: true, html: `${hero}${warn.join('')}${wk}${pe}${ra}
-    <h2 class="sec">Tutto il piano</h2><p class="mut">Più alta la collina, più km. Le bandiere sono le gare.</p>${profile(w?.n)}${du}${bak}` };
+    <h2 class="sec">Tutto il piano</h2><p class="mut">Più alta la collina, più km. Le bandiere sono le gare.</p>${profile(w?.n)}${du}${bak}`,
+    mount(el) { const b = el.querySelector('[data-a=nogh]'); if (b) b.onclick = () => { set.settings({ noGh: true }); b.closest('.callout').remove(); }; } };
 }

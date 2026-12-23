@@ -51,6 +51,7 @@ function gymCard(log, day, date) {
 }
 const otherCards = list => (list || []).map((o, i) => `<section class="card" data-sec="other"><div class="row"><h2 class="grow">Altra attività</h2><button type="button" class="xbtn" data-a="otherdel" data-i="${i}" aria-label="Togli questa attività">${icon('x')}</button></div>
   <div class="fields">${line(`other.${i}.name`, 'Cosa', o.name, 'Camminata, nuoto, stretching…')}${dur(`other.${i}.dur`, 'Durata', o.dur, { s: false })}</div>${rpe(`other.${i}.rpe`, o.rpe)}${area(`other.${i}.note`, 'Note', o.note)}</section>`).join('');
+const garminLine = g => g?.att?.length ? `<p class="sm mut" style="margin-top:14px">Dal Garmin: ${g.att.map(a => `<b>${esc(a.nome || 'Attività')}</b>${[a.ora, a.km && `${fmt(a.km)} km`, a.sec && mins(a.sec), a.fc && `FC ${a.fc}`].filter(Boolean).map(x => ', ' + x).join('')}`).join('; ')}. Se cambi un valore a mano, resta il tuo.</p>` : '';
 const light = p => { const c = L.painColor(p); return `<div class="light ${c}"><i></i><span><b>${c[0].toUpperCase() + c.slice(1)}.</b> ${L.painAdvice(p)}</span></div>`; };
 const painCard = (p, i) => `<div class="painc" data-pain="${i}"><div class="row"><div class="grow">${line(`pains.${i}.zone`, 'Dove', p.zone, 'Per esempio: ginocchio destro', 'zone')}</div><button type="button" class="xbtn" data-a="paindel" data-i="${i}" aria-label="Togli questo dolore">${icon('x')}</button></div>
   ${pick(`pains.${i}.level`, Array.from({ length: 11 }, (_, k) => [k, k]), p.level, { label: 'Quanto fa male, da 0 a 10', cls: 'ten eleven', num: true })}
@@ -79,6 +80,7 @@ export default function giorno(date, focus) {
       <section style="margin-top:14px">${pick('status', Object.entries(STATUS_UI).map(([k, [ic, n]]) => [k, icon(ic) + n]), log.status, { cls: 'status' })}</section>
       ${log.status === 'modificato' || skip ? `<section class="card">${area('reason', skip ? 'Perché è saltato' : 'Cosa è cambiato', log.reason, skip ? 'Stanco, lavoro, dolore, palestra chiusa…' : 'Più corto, spostato, bici al posto della corsa…')}</section>` : ''}
       ${missing ? '<p class="sm mut" style="margin-top:10px">Scrivi almeno i km: servono al totale della settimana.</p>' : ''}
+      ${garminLine(log.garmin)}
       ${skip ? '' : `${kinds.has('run') ? runCard(log, day) : ''}${kinds.has('bike') ? bikeCard(log.bike || {}) : ''}${kinds.has('thai') ? thaiCard(log.thai || {}, day) : ''}${kinds.has('gym') ? gymCard(log, day, date) : ''}${otherCards(log.other)}
       <h2 class="sec">Aggiungi un'attività</h2><div class="chips" style="margin-top:10px">${Object.entries(L.COMP).filter(([k]) => !kinds.has(k)).map(([k, n]) => `<button type="button" class="chip" data-a="open" data-k="${k}">${icon('plus')}${n}</button>`).join('')}<button type="button" class="chip" data-a="otheradd">${icon('plus')}Altro</button></div>`}
       <h2 class="sec" id="corpo">Come stai</h2>

@@ -22,7 +22,7 @@ App per telefono che segue un piano di allenamento di 27 settimane: mezza marato
 
 ## Dove stanno i dati
 
-Quello che registri sta solo sul telefono, nella memoria di Chrome. Il sito non riceve niente e non ha server, account o statistiche. Il backup è un file che si salva da "Dati e impostazioni".
+Quello che registri sta sul telefono, nella memoria di Chrome. Se colleghi GitHub, l'app lo copia a ogni salvataggio nel repository privato `E-Train-dati`, un file per giorno; da lì arrivano anche attività, sonno e peso letti dal Garmin. Il token resta sul telefono. In più si può salvare un backup da "Dati e impostazioni".
 
 I dati personali del piano (pesi di riferimento, dettagli fisici, testi completi della guida) sono in `dati-personali.json`, pubblico come il resto del repository. L'app lo legge al primo avvio; quello che cambi dopo resta sul telefono.
 
@@ -38,6 +38,7 @@ HTML, CSS e JavaScript senza dipendenze e senza compilazione. Per provarla serve
 | `js/logic.js` | confronti, ritmi, semaforo, carichi proposti |
 | `js/importer.js` | formato JSON `e-train-piano` |
 | `js/report.js` | testo del resoconto |
+| `js/sync.js`, `js/garmin.js` | copia su GitHub e dati del Garmin |
 | `js/art.js` | illustrazioni SVG |
 | `js/views/` | una schermata per file |
 

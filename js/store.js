@@ -5,6 +5,7 @@ import { isIso, clone } from './util.js';
 
 const P = 'etrain:';
 const cache = new Map();
+let logKeys = null;
 let onError = () => {};
 export const onStoreError = f => { onError = f; };
 
@@ -16,10 +17,16 @@ function read(key, def) {
   cache.set(key, v);
   return v;
 }
+// chi tiene la copia su GitHub vuole sapere cosa cambia; silently() è per quello che arriva già da lì
+let onWrite = () => {}, quiet = false;
+export const onStoreWrite = f => { onWrite = f; };
+export function silently(f) { quiet = true; try { return f(); } finally { quiet = false; } }
 function write(key, v) {
   cache.set(key, v);
+  if (key.startsWith('log:')) logKeys = null;
   try {
     if (v == null) localStorage.removeItem(P + key); else localStorage.setItem(P + key, JSON.stringify(v));
+    if (!quiet) onWrite(key);
     return true;
   } catch (e) { console.error(e); onError(e); return false; }
 }
@@ -27,7 +34,6 @@ function write(key, v) {
 addEventListener('storage', e => { if (!e.key) cache.clear(); else if (e.key.startsWith(P)) { cache.delete(e.key.slice(P.length)); logKeys = null; } });
 
 /* ---- giorni ---- */
-let logKeys = null;
 export function logDates() {
   if (!logKeys) {
     logKeys = [];
@@ -67,6 +73,8 @@ export const set = {
 
 /* ---- backup ---- */
 const PARTS = ['plan', 'profile', 'checks', 'settings', 'sent'];
+export const raw = { get: k => read(k, null), set: write };
+export const storeKeys = () => [...logDates().map(d => 'log:' + d), ...PARTS.filter(p => read(p, null) != null)];
 export function exportAll() {
   const out = { formato: 'e-train-backup', versione: 1, creato: new Date().toISOString(), giorni: {} };
   for (const d of logDates()) { const l = getLog(d); if (l) out.giorni[d] = l; }
