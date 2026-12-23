@@ -22,9 +22,9 @@ App per telefono che segue un piano di allenamento di 27 settimane: mezza marato
 
 ## Dove stanno i dati
 
-Solo sul telefono, nella memoria di Chrome. Il sito non riceve niente e non ha server, account o statistiche. Il backup è un file che si salva da "Dati e impostazioni".
+Quello che registri sta solo sul telefono, nella memoria di Chrome. Il sito non riceve niente e non ha server, account o statistiche. Il backup è un file che si salva da "Dati e impostazioni".
 
-I dati personali (pesi di riferimento, dettagli fisici) non sono in questo repository: si scrivono nell'app o si caricano da un file.
+I dati personali del piano (pesi di riferimento, dettagli fisici, testi completi della guida) sono in `dati-personali.json`, pubblico come il resto del repository. L'app lo legge al primo avvio; quello che cambi dopo resta sul telefono.
 
 ## Per chi ci mette mano
 
@@ -34,6 +34,7 @@ HTML, CSS e JavaScript senza dipendenze e senza compilazione. Per provarla serve
 | --- | --- |
 | `js/plan-data.js` | il piano: settimane, giorni, schede di palestra |
 | `js/guide-data.js` | i testi della guida |
+| `dati-personali.json` | pesi di riferimento, contesto e testi personali |
 | `js/logic.js` | confronti, ritmi, semaforo, carichi proposti |
 | `js/importer.js` | formato JSON `e-train-piano` |
 | `js/report.js` | testo del resoconto |

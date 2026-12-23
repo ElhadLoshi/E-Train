@@ -326,8 +326,8 @@ export const TYPES = {
 export const RUN_TYPES = ['lento', 'qualita', 'lungo', 'trail', 'test', 'gara'];
 export const KINDS = { carico: 'Carico', scarico: 'Scarico', gara: 'Gara' };
 
-// Date dei pesi di riferimento (tabella "Peso e misure"). I valori sono personali:
-// non stanno qui ma sul telefono (Dati > Pesi di riferimento).
+// Date dei pesi di riferimento (tabella "Peso e misure"). I valori stanno in dati-personali.json
+// e si possono cambiare nell'app (Dati > Pesi di riferimento).
 export const WEIGHT_MARKS = [
   { date: '2026-12-21', label: 'Partenza' },
   { date: '2027-01-31', label: 'Fine gennaio' },

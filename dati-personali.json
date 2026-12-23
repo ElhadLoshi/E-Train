@@ -1,0 +1,667 @@
+{
+ "formato": "e-train-personale",
+ "versione": 1,
+ "weightRef": {
+  "2026-12-21": {
+   "lo": 90,
+   "hi": 90
+  },
+  "2027-01-31": {
+   "lo": 88,
+   "hi": 88
+  },
+  "2027-02-28": {
+   "lo": 86.5,
+   "hi": 87
+  },
+  "2027-04-04": {
+   "lo": 85,
+   "hi": 86
+  },
+  "2027-05-31": {
+   "lo": 83,
+   "hi": 83
+  },
+  "2027-06-24": {
+   "lo": 81,
+   "hi": 83
+  }
+ },
+ "context": "23 anni, 1,82 m, 90 kg il 21/12/2026. Maratona del 29/11/2026 in 4h41', frenata dalle scarpe (vesciche ai mignoli, fascia plantare destra), non dal fiato. Mezza 2026 in 1h53', miglior 10 km circa 50:20, FC massima 191. Di solito 15-25 km a settimana, a blocchi. Ginocchia che soffrono in discesa, anca sinistra da tenere forte. Thai 20-21:30, corsa mar e ven alle 17:50. Peso obiettivo circa 85 kg ad aprile, 81-83 a giugno. Niente colazione, niente integratori, niente pesce e maiale. Scarpe da strada Brooks Glycerin Max 2 (44,5; il mio numero è 43).",
+ "days": {
+  "2027-01-16": "90' lento (circa 14 km). Primo lungo vero con le Brooks allacciate a tallone: guarda i mignoli."
+ },
+ "goals": {
+  "9": "Settimana leggera. Se le Brooks hanno dato ancora vesciche, entro fine mese decidi sulla scarpa da strada."
+ },
+ "guide": {
+  "piano": [
+   [
+    "h",
+    "Dove sei oggi"
+   ],
+   [
+    "p",
+    "90 kg per 1,82 m, 23 anni. Maratona del 29/11 in 4h41': frenata dalle scarpe (vesciche ai mignoli, fascia plantare destra), non dal fiato. Da allora niente corsa, Thai dal 2/12. Mezza 2026 in 1h53', miglior 10 km circa 50:20. Di solito 15-25 km a settimana, a blocchi."
+   ],
+   [
+    "h",
+    "Obiettivi"
+   ],
+   [
+    "ul",
+    [
+     "**Mezza di Firenze**, dom 4/4 (data da confermare): 1h45', 1h40' se il test di marzo lo dice.",
+     "**Lavaredo 20K**, gio 24/6 ore 17: 20 km, +1.000 m, 4 ore di tempo massimo. Arrivare bene, obiettivo di tempo dopo il Mugello.",
+     "**Corpo**: circa 85 kg ad aprile, 81-83 a giugno, più forte."
+    ]
+   ],
+   [
+    "h",
+    "Vincoli"
+   ],
+   [
+    "p",
+    "Thai lun (tecnica), mer (pao), gio (sparring), 20-21:30. Corsa mar e ven alle 17:50, lungo il sabato mattina, domenica libera. Palestra mar/ven dopo la corsa o nel weekend, 1h30-2h. Niente colazione, niente integratori, niente pesce e maiale."
+   ],
+   [
+    "h",
+    "Le scelte del piano"
+   ],
+   [
+    "ul",
+    [
+     "**Continuità prima di tutto.** Su Strava si vede lo schema: due-tre mesi buoni prima di una gara, poi mesi quasi fermi (aprile-agosto 2026). La cosa che ti farà migliorare di più è correre tre volte a settimana per 27 settimane di fila. Nessun allenamento singolo vale quanto questo.",
+     "**Il volume sale piano.** Da circa 21 km a 40-43 km a settimana per la mezza, con una settimana di scarico ogni 3-4. Con 90 kg i tendini si adattano più lentamente del fiato: è lì che nascono gli infortuni.",
+     "**Giorni duri duri, giorni facili facili.** Martedì qualità e palestra per le gambe. Venerdì sempre lento, perché giovedì lo sparring ti lascia le gambe piene di botte. Sabato il lungo, domenica bici e palestra per la parte alta.",
+     "**Torna la bici.** Fiato in più senza impatto sui piedi e sulle ginocchia, e calorie in più per dimagrire.",
+     "**Due blocchi.** Fino al 4 aprile strada e mezza. Dal 5 aprile trail: salite, discese, montagna, con l'Ultra Trail Mugello del 25/4 come prova generale."
+    ]
+   ],
+   [
+    "h",
+    "Sull'obiettivo di 1h40'"
+   ],
+   [
+    "x",
+    "1h40' vuol dire 4:44/km per 21 km. Oggi il tuo 10 km migliore, circa 50:20, vale una mezza in circa 1h51'. Per 1h40' serve un 10 km sotto 45:30: un salto di 5 minuti in 15 settimane, mentre dimagrisci. Non è impossibile, ma è il caso migliore. Il piano punta a **1h45' (4:59/km)**, che è già un grande passo dall'1h53' di marzo. Il test del 9 marzo decide: se corri i 10 km sotto i 46', in gara si prova l'1h40'-1h42'. Partire al ritmo che si spera di avere, invece di quello che si ha, è l'errore che costa di più."
+   ],
+   [
+    "h",
+    "Il blocco strada, fino al 4 aprile"
+   ],
+   [
+    "p",
+    "Gli allenamenti in piano si fanno alle Cascine o sui lungarni, le salite a Impruneta. Ogni lungo e ogni qualità comincia lento. \"RM\" è il ritmo mezza della tabella dei ritmi."
+   ],
+   [
+    "h",
+    "Il blocco trail, dal 5 aprile"
+   ],
+   [
+    "p",
+    "Lavaredo 20K è corta ma ha salite ripide e discese tecniche, e i bastoncini non sono ammessi. Le gambe devono imparare tre cose: camminare forte in salita con le mani sulle cosce, correre in discesa senza frenare tutto con i quadricipiti, e tenere duro nell'ultima ora. Il lungo del sabato si fa in montagna (Monte Morello, Monte Giovi, Pratomagno, Abetone, San Marcello), sempre con il gilet e almeno mezzo litro, come in gara."
+   ]
+  ],
+  "settimana": [
+   [
+    "t",
+    [
+     "Giorno",
+     "Di giorno",
+     "Sera"
+    ],
+    [
+     [
+      "Lunedì",
+      "—",
+      "Thai tecnica, 20-21:30 (sforzo basso)"
+     ],
+     [
+      "Martedì",
+      "Corsa alle 17:50: **qualità** (ripetute, soglia, salite)",
+      "Palestra A: gambe e core (60-75')"
+     ],
+     [
+      "Mercoledì",
+      "—",
+      "Thai pao, 20-21:30 (sforzo alto)"
+     ],
+     [
+      "Giovedì",
+      "—",
+      "Thai sparring, 20-21:30 (sforzo medio-alto, botte alle gambe)"
+     ],
+     [
+      "Venerdì",
+      "Corsa alle 17:50: **lento** + allunghi + routine piedi (10')",
+      "Libera. Nel blocco trail qui va la Palestra B"
+     ],
+     [
+      "Sabato",
+      "Mattina: **lungo** (da aprile in montagna)",
+      "Pizza"
+     ],
+     [
+      "Domenica",
+      "Bici 60-90' facile, oppure camminata o trail facile",
+      "Palestra B: parte alta e core (60-75')"
+     ]
+    ]
+   ],
+   [
+    "n",
+    "Se giovedì lo sparring ti lascia lividi profondi o fai fatica a camminare, venerdì bici 45' al posto della corsa. La corsa di venerdì non si sposta mai al sabato: il lungo resta da solo."
+   ]
+  ],
+  "ritmi": [
+   [
+    "live",
+    "ritmi"
+   ],
+   [
+    "h",
+    "Ritmi di riferimento del piano"
+   ],
+   [
+    "t",
+    [
+     "Tipo",
+     "Passo /km",
+     "FC",
+     "Sensazione"
+    ],
+    [
+     [
+      "Lento",
+      "6:15 – 6:45",
+      "sotto 148",
+      "Parli a frasi intere. Col caldo o dopo la Thai vale la FC, non il passo."
+     ],
+     [
+      "Lungo",
+      "6:10 – 6:40",
+      "sotto 150",
+      "Come il lento. Negli ultimi km la FC può salire un po'."
+     ],
+     [
+      "Medio",
+      "5:30 – 5:45",
+      "150 – 160",
+      "Frasi brevi."
+     ],
+     [
+      "Soglia",
+      "5:05 – 5:15 a gennaio, 4:55 – 5:05 a marzo",
+      "165 – 175",
+      "Duro ma sotto controllo: riesci a dire 3-4 parole."
+     ],
+     [
+      "RM (ritmo mezza)",
+      "4:59 (obiettivo 1h45'); si aggiorna dopo i test",
+      "165 – 175",
+      "In allenamento solo a blocchi. 21 km di fila solo il giorno della gara."
+     ],
+     [
+      "Ripetute 1 km",
+      "4:45 – 4:55",
+      "fino a 180",
+      "Duro. L'ultima deve venire come la prima."
+     ],
+     [
+      "Salite",
+      "a sensazione",
+      "165 – 180",
+      "Forte ma con tecnica: busto dritto, passi corti, braccia attive."
+     ],
+     [
+      "Allunghi",
+      "—",
+      "—",
+      "20\" in progressione, sciolti, non uno sprint. 40\" camminando tra uno e l'altro."
+     ]
+    ]
+   ],
+   [
+    "n",
+    "FC massima registrata su Strava: 191. Le FC sono stime dai tuoi dati: con caldo, poco sonno o dopo una Thai pesante conta la sensazione."
+   ],
+   [
+    "h",
+    "Come leggere i test sui 10 km"
+   ],
+   [
+    "p",
+    "**Test 1** (martedì 26/1) fissa i ritmi di allenamento: soglia = passo del test + 10-15\"/km, ripetute = passo del test, RM per febbraio = 4:59 se il test è sotto i 48', altrimenti passo del test + 15\". **Test 2** (martedì 9/3) decide l'obiettivo in gara:"
+   ],
+   [
+    "t",
+    [
+     "Test 2: 10 km in",
+     "Obiettivo mezza",
+     "Ritmo gara",
+     "Note"
+    ],
+    [
+     [
+      "sotto 46:00",
+      "1h40' – 1h42'",
+      "4:45 – 4:50",
+      "Si prova l'1h40': parti a 4:50 e scendi dopo il 10° km."
+     ],
+     [
+      "46:00 – 47:30",
+      "1h43' – 1h45'",
+      "4:53 – 4:59",
+      "Lo scenario su cui è costruito il piano."
+     ],
+     [
+      "47:30 – 49:30",
+      "1h46' – 1h49'",
+      "5:02 – 5:10",
+      "Comunque un bel passo avanti dall'1h53'."
+     ],
+     [
+      "oltre 49:30",
+      "1h50' – 1h52'",
+      "5:13 – 5:18",
+      "Qualcosa non va (sonno, peso, Thai): ne parliamo e si aggiusta il blocco trail."
+     ]
+    ]
+   ]
+  ],
+  "palestra": [
+   [
+    "p",
+    "Due sedute a settimana più 10 minuti per i piedi il venerdì. Le schede indicano serie, ripetute e intensità, il carico lo scegli tu. **RPE 7-8** vuol dire che a fine serie ti restano 2-3 ripetizioni. Quando chiudi tutte le serie a RPE 7 o meno, la volta dopo aumenti il carico. La Palestra A si fa dopo la corsa di qualità: le gambe sono già stanche, quindi niente massimali."
+   ],
+   [
+    "h",
+    "Palestra A — gambe e core (martedì, 60-75')"
+   ],
+   [
+    "t",
+    [
+     "Esercizio",
+     "Dic – gen (sett. 1-6)",
+     "Feb – mar (sett. 7-13)",
+     "Apr – giu (sett. 16-25)",
+     "A cosa serve"
+    ],
+    [
+     [
+      "Squat (bilanciere o front squat)",
+      "4 x 6, RPE 7-8",
+      "4 x 4-5, RPE 8",
+      "Squat bulgaro 3 x 8 per gamba, 3\" in discesa",
+      "Forza di base, ginocchia"
+     ],
+     [
+      "Stacco rumeno",
+      "3 x 8",
+      "3 x 6",
+      "Su una gamba, 3 x 8 per gamba",
+      "Femorali e glutei, schiena"
+     ],
+     [
+      "Affondi bulgari / step-up",
+      "Bulgari 3 x 8 per gamba",
+      "Step-up con manubri 3 x 8 per gamba",
+      "Step-up alto con manubri 3 x 10 + affondi camminati 3 x 10",
+      "Salite senza bastoncini"
+     ],
+     [
+      "Step-down eccentrico",
+      "—",
+      "—",
+      "3 x 10 per gamba, scendi in 3\" da uno step alto",
+      "Le discese: i quadricipiti che frenano"
+     ],
+     [
+      "Hip thrust",
+      "3 x 10",
+      "3 x 8",
+      "3 x 10",
+      "Spinta, stabilità di anca e ginocchio"
+     ],
+     [
+      "Calf raise su una gamba, lento (3\" su, 3\" giù), asciugamano arrotolato sotto le dita",
+      "3 x 12 per gamba",
+      "3 x 12 + 3 x 8 balzi su box (atterraggio morbido)",
+      "3 x 15 + sollevamento punte (tibiali) 3 x 15",
+      "Polpacci e fascia plantare"
+     ],
+     [
+      "Core",
+      "Pallof press 3 x 10 per lato, dead bug 3 x 10, plank laterale 3 x 30-45\"",
+      "Ab wheel 3 x 8-10, hanging knee raise 3 x 10, Copenhagen plank 3 x 20\"",
+      "Pallof press, plank laterale con gamba sollevata 3 x 30\", ab wheel 3 x 10",
+      "Addome, tenuta del busto, anca"
+     ]
+    ]
+   ],
+   [
+    "n",
+    "Riduzione: ultima seduta pesante il 16/3 e il 1/6, poi solo versioni leggere (2 serie, 60%). Niente Palestra A nelle settimane delle gare. I balzi su box solo nelle settimane 7-12."
+   ],
+   [
+    "h",
+    "Palestra B — parte alta e core (domenica, o venerdì nel blocco trail, 60-75')"
+   ],
+   [
+    "t",
+    [
+     "Esercizio",
+     "Serie x ripetute",
+     "Note"
+    ],
+    [
+     [
+      "Panca piana (o con manubri)",
+      "4 x 6-8",
+      "RPE 7-8"
+     ],
+     [
+      "Trazioni alla sbarra (anche assistite) o lat machine",
+      "4 x 5-8",
+      "Schiena e presa, utili anche nel clinch"
+     ],
+     [
+      "Rematore con manubrio",
+      "3 x 10 per lato",
+      ""
+     ],
+     [
+      "Military press o spinte con manubri",
+      "3 x 8",
+      ""
+     ],
+     [
+      "Farmer walk",
+      "3 x 30-40 m",
+      "Presa, spalle, core"
+     ],
+     [
+      "Hanging leg raise",
+      "3 x 10",
+      "Addome basso"
+     ],
+     [
+      "Ab wheel o rollout con bilanciere",
+      "3 x 8-10",
+      "Addome profondo"
+     ],
+     [
+      "Plank laterale",
+      "3 x 40\" per lato",
+      "Obliqui, anca"
+     ]
+    ]
+   ],
+   [
+    "n",
+    "Per l'addome conta di più la costanza che il volume: due sedute di core a settimana più il plank del venerdì, sempre, per 27 settimane. La pancia che si vede dipende dal grasso, cioè dall'alimentazione."
+   ]
+  ],
+  "scarpe": [
+   [
+    "ul",
+    [
+     "**Cosa è successo in maratona.** Le Brooks Glycerin Max 2 sono un 44,5 e il tuo numero è il 43: un numero e mezzo in più. Il piede scivolava, tu hai stretto i lacci per tenerlo fermo, e la scarpa ha schiacciato il lato esterno del piede: mignoli, dito vicino e il bordo esterno della pianta, cioè le zone della tavola anatomica che mi hai mandato. Il problema è la calzata, non l'ammortizzazione: le Brooks vanno bene per strada e restano le tue scarpe per la mezza.",
+     "**Correzioni a costo zero.** Allacciatura a tallone (\"heel lock\" o \"runner's loop\", usa l'ultimo occhiello): blocca il tallone e ti permette di lasciare morbido l'avampiede. Lacci larghi sulle dita, saltando l'occhiello che preme. Calze tecniche un po' più spesse, o con le dita separate, per i mignoli. Vaselina o crema anti-sfregamento su mignoli e dito vicino nei lunghi oltre i 15 km.",
+     "**La verifica.** I lunghi di gennaio (settimane 3-5) dicono se basta. Se le vesciche tornano anche con il nodo a tallone, l'unica soluzione vera è una scarpa da strada della misura giusta (43,5-44) per la mezza. Decidi entro fine febbraio, così hai 5 settimane per abituarti.",
+     "**Scarpe da trail (budget 180 €), da comprare a gennaio.** Ti servono ammortizzazione alta (90 kg e ginocchia che soffrono), punta larga (mignoli), suola che tiene su roccia e ghiaione, drop 4-8 mm. Misura: 43,5-44, cioè mezzo numero o uno sopra il tuo 43, con un pollice libero davanti. Provale di pomeriggio, con le calze da corsa, e scendi su una rampa: le dita non devono toccare la punta. Modelli da provare, o la loro versione più recente: Hoka Speedgoat (c'è anche larga), Brooks Caldera o Cascadia, Saucony Xodus Ultra, Topo Ultraventure (punta molto larga), Salomon Ultra Glide.",
+     "**Le Salomon Sense Ride 5** restano per i trail corti, sotto l'ora, quando le ginocchia stanno bene. Per le discese lunghe servono quelle nuove.",
+     "**Mai niente di nuovo in gara.** Le scarpe da trail devono avere almeno 60-80 km prima del Mugello, e gilet, borracce e calze devono essere già usati nei lunghi."
+    ]
+   ]
+  ],
+  "gare": [
+   [
+    "t",
+    [
+     "Data",
+     "Gara",
+     "Distanza",
+     "Ruolo",
+     "Da fare"
+    ],
+    [
+     [
+      "Dom 4/4 (o 11/4)",
+      "Half Marathon Firenze",
+      "21,1 km",
+      "Obiettivo 1",
+      "Data non ancora confermata (i siti dicono 4 o 11 aprile). Iscriviti appena aprono: nel 2025 le iscrizioni si sono chiuse a metà marzo."
+     ],
+     [
+      "Dom 25/4",
+      "Ultra Trail Mugello, Firenzuola",
+      "23 km, +1.280 m",
+      "Prova generale trail, sforzo controllato",
+      "Iscrizione con il Ponte Scandicci. Dati dai calendari online: verifica sul sito della gara."
+     ],
+     [
+      "Dom 16/5",
+      "Trail del Falterona, Pratovecchio (facoltativa)",
+      "28 km",
+      "Lungo in gara, non a tutta",
+      "Dislivello non indicato nei calendari: verificalo prima di iscriverti."
+     ],
+     [
+      "Gio 24/6, 17:00",
+      "Lavaredo 20K, Cortina",
+      "20 km, +1.000 m, 4 ore max",
+      "Obiettivo 2",
+      "Le iscrizioni sono chiuse (lotteria di settembre): do per scontato che il pettorale ce l'hai. Vedi la pagina di Lavaredo."
+     ]
+    ]
+   ],
+   [
+    "n",
+    "Alternative trovate nei calendari 2027 (date da confermare): Vitello Trail a Fiesole, 17 km, dom 21/2; Chianti Classico Marathon 22 km +650 m a Mercatale, dom 9/5; Montanaro Trail 30 km a San Marcello, dom 9/5. L'Alpe della Luna (11/4) e il Chianti Ultra Trail (21/3) sono troppo vicini alla mezza."
+   ],
+   [
+    "x",
+    "**Se la mezza è l'11 aprile:** dopo la settimana 12 ripeti la settimana 10 (stessi allenamenti, Thai normale), poi fai la 13, la 14 e la 15 spostate di 7 giorni. Nel blocco trail salti il Mugello del 25/4, troppo vicino: come prova usi il Falterona del 16/5."
+   ]
+  ],
+  "alimentazione": [
+   [
+    "p",
+    "Niente dieta rigida e niente bilancia per il cibo. Bastano tre regole, una giornata tipo e un controllo del peso a settimana. Per darti un ordine di grandezza: con corsa e Thai consumi circa 3.300-3.500 kcal al giorno, e per perdere 0,3-0,5 kg a settimana ne servono circa 2.800-3.000. Non devi contarle: le tre regole ti ci portano da sole."
+   ],
+   [
+    "h",
+    "Le tre regole"
+   ],
+   [
+    "ul",
+    [
+     "**Proteine a ogni pasto**: 140-160 g al giorno. Senza integratori è la cosa più difficile, quindi qui sotto c'è la tabella. Le proteine tengono i muscoli mentre perdi grasso e ti tengono sazio.",
+     "**Carboidrati in base all'allenamento.** Normali nei giorni di corsa e di pao, di più il sabato del lungo, meno la domenica e la sera dei giorni leggeri. Il riso, gli gnocchi e la pasta di tua mamma vanno bene: il punto è aggiungerci proteine e verdura, non toglierli.",
+     "**Verdura o frutta a ogni pasto**, quelle che ti piacciono (le zucchine no, va benissimo). Riempiono e costano poche calorie."
+    ]
+   ],
+   [
+    "h",
+    "La giornata tipo"
+   ],
+   [
+    "t",
+    [
+     "Quando",
+     "Lun, mer, gio (Thai)",
+     "Mar e ven (corsa alle 17:50)",
+     "Sabato (lungo)",
+     "Domenica"
+    ],
+    [
+     [
+      "Mattina",
+      "Niente, se non ti va. Verso le 10:30, se riesci: yogurt greco o skyr + un frutto.",
+      "Come gli altri giorni.",
+      "Pre-lungo 45' prima: tè con miele e 2 fette biscottate, o mezza banana. Se dà nausea, solo un succo di frutta.",
+      "Libera."
+     ],
+     [
+      "Pranzo 12:30",
+      "Il piatto di tua mamma + una fonte di proteine + verdura.",
+      "Come gli altri giorni, carboidrati normali.",
+      "Dopo il lungo: pasto abbondante con carboidrati e proteine entro 1-2 ore.",
+      "Normale, carboidrati un po' meno."
+     ],
+     [
+      "Spuntino",
+      "18:30-19:00: panino con bresaola o tacchino, oppure yogurt greco + frutta + frutta secca. Il mercoledì un po' più abbondante.",
+      "16:45-17:00: banana + 2-3 cracker, o fette biscottate con marmellata. Poco grasso e poca fibra.",
+      "—",
+      "Se hai fame: yogurt, frutta."
+     ],
+     [
+      "Cena",
+      "22-23: leggera e veloce, così dormi. Piatto proteico + verdura + poco pane o patate.",
+      "Dopo palestra, verso le 20:30: proteine + carboidrati + verdura.",
+      "Pizza: vedi sotto.",
+      "Proteine + verdura + pane."
+     ]
+    ]
+   ],
+   [
+    "n",
+    "Stare a digiuno la mattina va bene, se nel resto della giornata arrivi alle proteine. Lo spuntino prima della corsa delle 17:50 invece serve: dalle 12:30 sono più di 5 ore, e per la qualità di martedì arrivare vuoto vuol dire allenarsi peggio."
+   ],
+   [
+    "h",
+    "Dove trovare le proteine (senza pesce e senza maiale)"
+   ],
+   [
+    "t",
+    [
+     "Alimento",
+     "Porzione",
+     "Proteine"
+    ],
+    [
+     [
+      "Petto di pollo o tacchino",
+      "150 g",
+      "circa 35 g"
+     ],
+     [
+      "Manzo magro o macinato",
+      "150 g",
+      "circa 32 g"
+     ],
+     [
+      "Bresaola",
+      "70 g",
+      "circa 22 g"
+     ],
+     [
+      "Uova",
+      "3",
+      "circa 19 g"
+     ],
+     [
+      "Legumi cotti (ceci, lenticchie, fagioli)",
+      "200 g",
+      "circa 15 g"
+     ],
+     [
+      "Parmigiano",
+      "30 g",
+      "circa 10 g"
+     ],
+     [
+      "Yogurt greco 0%",
+      "170 g",
+      "circa 17 g"
+     ],
+     [
+      "Skyr",
+      "150 g",
+      "circa 16 g"
+     ],
+     [
+      "Fiocchi di latte",
+      "200 g",
+      "circa 22 g"
+     ],
+     [
+      "Mozzarella",
+      "125 g",
+      "circa 22 g"
+     ],
+     [
+      "Ricotta",
+      "150 g",
+      "circa 15 g"
+     ],
+     [
+      "Latte",
+      "250 ml",
+      "circa 8 g"
+     ]
+    ]
+   ],
+   [
+    "n",
+    "Esempio per arrivare a 150 g: yogurt greco (17) + pranzo con 150 g di pollo (35) + panino con bresaola (22) + cena con 3 uova e parmigiano (29) + latte o fiocchi di latte (20-25) + il resto da pane, pasta e legumi. Occhio al maiale nascosto: prosciutto, salame, mortadella, speck, molti würstel e alcuni ripieni di ravioli."
+   ],
+   [
+    "h",
+    "Pranzi da chiedere a tua mamma"
+   ],
+   [
+    "p",
+    "Riso con pollo al curry e piselli · Pasta al ragù di manzo · Gnocchi al pomodoro + petto di tacchino · Ravioli ricotta e spinaci + bresaola e rucola · Pasta e ceci o lenticchie con parmigiano · Pasta al pesto + pollo · Farro o cous cous con pollo, ceci e verdure · Polpette di manzo al sugo + pane · In primavera: riso freddo con uova sode, mozzarella e pomodorini."
+   ],
+   [
+    "h",
+    "Cene veloci dopo la Thai"
+   ],
+   [
+    "p",
+    "Omelette di 3 uova con verdure + pane · Pollo o tacchino + patate + insalata · Bresaola con fiocchi di latte o mozzarella + pane · Hamburger di manzo + verdure grigliate (niente zucchine) + pane · Se è mezzanotte: yogurt greco + frutta + un po' di frutta secca."
+   ],
+   [
+    "h",
+    "La pizza del sabato, le feste, l'acqua"
+   ],
+   [
+    "ul",
+    [
+     "**Pizza:** di regola 1 pizza + un'insalata o un antipasto proteico (bresaola e rucola, caprese). Le 2 pizze restano per i sabati dei lunghi da 2 ore o più: lì ti servono davvero, sono circa una o due volte al mese.",
+     "**Natale, Santo Stefano, Capodanno, Pasqua:** mangi senza contare. La corsa la fai la mattina, prima del pranzo. Il giorno dopo giornata normale: niente digiuni per \"recuperare\".",
+     "**Acqua:** 2-3 litri al giorno, di più nei giorni di Thai. Il colore dell'urina chiaro è il controllo più semplice.",
+     "**Gel e borracce:** dai lunghi di febbraio prova i gel (uno ogni 35-40' oltre l'ora). Trovane uno che non ti dà nausea e usa sempre quello, in gara compresa."
+    ]
+   ],
+   [
+    "h",
+    "Peso e misure"
+   ],
+   [
+    "p",
+    "Ti pesi una volta a settimana, il mercoledì mattina, a digiuno, dopo il bagno. Il lunedì no: la pizza del sabato sballa il numero. Ogni due settimane misuri il giro vita all'altezza dell'ombelico. Conta la tendenza, non il numero del singolo giorno."
+   ],
+   [
+    "live",
+    "pesi"
+   ],
+   [
+    "ul",
+    [
+     "Se scendi più di 0,7 kg a settimana per due settimane, mangia di più: rischi infortuni e allenamenti vuoti.",
+     "Se il peso è fermo da tre settimane: seconda pizza solo una volta al mese e meno carboidrati nella cena dei giorni di Thai.",
+     "Nella settimana della gara niente deficit."
+    ]
+   ],
+   [
+    "n",
+    "Il peso misura poco la ricomposizione: se il giro vita scende e i carichi in palestra salgono, stai perdendo grasso e mettendo muscolo, anche se la bilancia si muove lentamente."
+   ]
+  ]
+ }
+}

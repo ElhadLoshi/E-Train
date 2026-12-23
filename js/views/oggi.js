@@ -1,7 +1,7 @@
 import { today, addDays, dayLong, day3, dm, dmy, diffDays, dow, plural, stamp } from '../util.js';
 import { CHECKS } from '../guide-data.js';
 import * as L from '../logic.js';
-import { getLog, get, set, logDates } from '../store.js';
+import { getLog, get, logDates } from '../store.js';
 import { esc, md, it, icon, statusDot, dayTags, facts, zonesBox, profile, kmMeter, doneSummary, gymLabel, TYPES } from './common.js';
 import { scene, pebble, glyph } from '../art.js';
 
@@ -28,7 +28,6 @@ export default function oggi() {
   for (const x of recent.slice(0, 2)) { const c = L.painColor(x); warn.push(`<div class="callout ${c === 'rosso' ? 'bad' : 'warn'}"><b>${esc(x.zone || 'Dolore')}: ${c}.</b> ${L.painAdvice(x)}</div>`); }
   if (dow(now) === 2 && l?.weight == null) warn.push(`<div class="callout"><b>Mercoledì: giorno della bilancia.</b> A digiuno, dopo il bagno. <a class="link" href="#/giorno/${now}/corpo">Segna il peso</a></div>`);
 
-  if (!get.profile().weightRef && !get.settings().noRef) warn.push('<div class="callout"><b>Completa l\'app.</b> Per privacy i pesi di riferimento e i dettagli su di te non sono nel sito: carica il file con i dati personali, oppure scrivi i pesi a mano. <br><a class="link" href="#/dati">Vai a Dati</a> &nbsp; <button type="button" class="link" data-a="noref">Non ora</button></div>');
 
   let wk = '';
   if (w) {
@@ -54,6 +53,5 @@ export default function oggi() {
   const bak = n >= 7 && (!bk || Date.now() - bk.ts > 14 * 864e5) ? `<div class="callout"><b>${bk ? `Ultimo backup: ${stamp(bk.ts)}.` : 'Non hai ancora fatto un backup.'}</b> I dati stanno solo su questo telefono. <a class="link" href="#/dati">Salva una copia</a></div>` : '';
 
   return { title: 'Oggi', over: true, html: `${hero}${warn.join('')}${wk}${pe}${ra}
-    <h2 class="sec">Tutto il piano</h2><p class="mut">Più alta la collina, più km. Le bandiere sono le gare.</p>${profile(w?.n)}${du}${bak}`,
-    mount(el) { const b = el.querySelector('[data-a=noref]'); if (b) b.onclick = () => { set.settings({ noRef: true }); b.closest('.callout').remove(); }; } };
+    <h2 class="sec">Tutto il piano</h2><p class="mut">Più alta la collina, più km. Le bandiere sono le gare.</p>${profile(w?.n)}${du}${bak}` };
 }

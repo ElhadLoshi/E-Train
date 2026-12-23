@@ -16,7 +16,7 @@ const checklist = id => { const c = get.checks(); return `<section class="card" 
 const live = {
   ritmi: () => pacesBox(today()),
   piedi: () => table(['Esercizio', 'Serie x ripetute', 'A cosa serve'], FEET),
-  pesi: () => { const r = L.weightRef(); return r.length ? table(['Quando', 'Peso di riferimento'], r.map(x => [x.label, x.lo === x.hi ? `circa ${it(x.lo)} kg` : `circa ${it(x.lo)}-${it(x.hi)} kg`])) : '<div class="callout">I pesi di riferimento sono personali e stanno solo sul telefono. <a class="link" href="#/dati/pesi">Inserisci i pesi</a></div>'; },
+  pesi: () => { const r = L.weightRef(); return r.length ? table(['Quando', 'Peso di riferimento'], r.map(x => [x.label, x.lo === x.hi ? `circa ${it(x.lo)} kg` : `circa ${it(x.lo)}-${it(x.hi)} kg`])) : '<div class="callout">Mancano i pesi di riferimento. <a class="link" href="#/dati/pesi">Inserisci i pesi</a></div>'; },
   lavaredo: () => { const g = L.lavaredoGoal(); return g ? `<div class="callout"><b>Dal tuo Mugello (${hms(g.mugello)}):</b> primo riferimento per Lavaredo ${hms(g.goal)}.</div>` : ''; },
 };
 function block(b) {

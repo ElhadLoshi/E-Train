@@ -4,6 +4,7 @@ import { tabGlyph } from './art.js';
 import { onStoreError, logDates } from './store.js';
 import { mountTimer } from './timer.js';
 import { registerWorker, onInstallReady } from './install.js';
+import { loadPersonal } from './personal.js';
 import oggi from './views/oggi.js';
 import { piano, settimana } from './views/piano.js';
 import giorno from './views/giorno.js';
@@ -80,5 +81,6 @@ onStoreError(() => toast('Non riesco a salvare: lo spazio è finito. Fai subito 
 onInstallReady(() => { if (location.hash === '#/dati') render({ keep: true }); });
 mountTimer(document.getElementById('timer'));
 render();
+loadPersonal().then(ok => { if (ok && !document.activeElement?.matches('input, textarea, select')) render({ keep: true }); });
 registerWorker(activate => toast('È pronta una versione nuova di E-Train', { action: 'Aggiorna', onAction: activate, ms: 60000 }));
 if (logDates().length) navigator.storage?.persist?.().catch(() => {});

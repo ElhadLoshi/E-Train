@@ -1,4 +1,4 @@
-// La guida: testi del piano, senza dati personali.
+// La guida: testi del piano. Le versioni con i dati personali stanno in dati-personali.json.
 // Blocchi: ['h',titolo] ['p',testo] ['ul',[...]] ['t',[testata],[[riga]...]] ['n',nota] ['x',riquadro]
 // ['live',nome] = parte calcolata dall'app, ['check',lista] = lista da spuntare
 export const GUIDE = [

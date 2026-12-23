@@ -1,5 +1,5 @@
 // Installazione, aggiornamenti e protezione dei dati.
-export const VERSION = '1.0.0';
+export const VERSION = '1.1.0';
 let prompt = null, onReady = () => {};
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); prompt = e; onReady(); });
 addEventListener('appinstalled', () => { prompt = null; navigator.storage?.persist?.(); });
